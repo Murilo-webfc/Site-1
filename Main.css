@@ -1,0 +1,86 @@
+body  {
+    font-family : monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+ul {
+    font-family: helvetica;
+}
+li {
+    list-style-type: circle;
+}
+    .list {
+        list-style: square;
+    }
+     {
+       font-family: monospace;
+}
+
+.light-theme {
+    color: var(--black);
+    background: var(--green);
+    --bg: var(--green);
+    --fontcolor: var(--black);
+
+}
+:root {
+    --green: #00ff00;
+    --white: #ffffff;
+    --black: #000000;
+    * {
+        color: var(--fontcolor);
+        font-family: helvetica;
+    }
+
+    body.dark-theme {
+        background: var(--bg);
+    }
+}
+
+
+.dark-theme {
+    --bg: var(--black);
+    --fontcolor: var(--green);
+}
+
+.btn {
+    color : var(--btnfontcolor);
+    background-color: var(--btnbg);
+    
+    
+}
+
+
+.btn{
+
+    position: absolute;
+    top: 20px;
+    left: 250px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    color: var(--btnfontcolor);
+    background-color: var(--btnbg);
+
+}
+
+.btn:focus{outline-style: none;}
+
+
+.light-theme {
+    --bg: var(--green);
+    --fontcolor: var(--black);
+    --btnbg: var(--black);
+    --btnfontcolor: var(--white);
+}
+
+.dark-theme {
+    --bg: var(--black);
+    --fontcolor: var(--green);
+    --btnbg: var(--white);
+    --btnfontcolor: var(--black);
+}
+
